@@ -26,8 +26,8 @@ Business
 | description     |   string      |  not null, indexed            |
 | created_at      |  datatime     |  not null                     |        
 | updated_at      |  datatime     |  not null                     |
-index on user_id
-has_many  reviews;
+* index on user_id
+* has_many  reviews;
 
 Reviews
 |  column name    |   data type   |    details                    | 
