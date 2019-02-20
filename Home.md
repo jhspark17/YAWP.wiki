@@ -46,6 +46,7 @@ Pictures
 | -------------   | ------------- | -------------                 |
 | id              |   integer     |  not null, primary key        |
 | caption         |   string      |  not null,                    |
-| business_id     |   integer     |  not null, indexed, unique    | 
+| business_id     |   integer     |  not null, indexed, unique    |
+| user_id         |   integer     |  not null, indexed, unique    | 
 | created_at      |  datatime     |  not null                     |        
 | updated_at      |  datatime     |  not null                     |
