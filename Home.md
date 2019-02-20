@@ -33,7 +33,7 @@ Reviews
 |  column name    |   data type   |    details                    | 
 | -------------   | ------------- | -------------                 |
 | id              |   integer     |  not null, primary key        |
-| user_id         |   integer     |  not null, indexed,unique     |
+| user_id         |   integer     |  not null, indexed, unique    |
 | business_id     |   integer     |  not null,                    |
 | review_id       |   integer     |  not null                     |
 | body            |   string      |  not null, indexed            |
