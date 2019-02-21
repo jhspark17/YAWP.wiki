@@ -8,7 +8,6 @@ entities: {
       name: 'Darren',
       username: 'dyong',
       email: 'dyong@aaonline.io'
-      profile_picture: 'p
       },
     2: {
       id: 2,
