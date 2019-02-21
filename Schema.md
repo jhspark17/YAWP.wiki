@@ -17,6 +17,7 @@
 `has_many: :photos`
 
 `Business`
+
 |  column name      |   data type   |    details                    | 
 | -------------     | ------------- | -------------                 |
 | `id`              |   integer     |  not null, primary key        |
@@ -29,11 +30,13 @@
 | `link of website` |  string       |  not null                     |
 | `created_at`      |  datatime     |  not null                     |        
 | `updated_at`      |  datatime     |  not null                     |
+
 * index on user_id
 * has_many reviews;
 * has_many :pictures
 
 `Reviews`
+
 |  column name      |   data type   |    details                    | 
 | -------------     | ------------- | -------------                 |
 | `id`              |   integer     |  not null, primary key        |
@@ -49,6 +52,7 @@ has_many :reviews(reviews of reviews)
 
 
 `Pictures`
+
 |  column name      |   data type   |    details                    | 
 | -------------     | ------------- | -------------                 |
 | `id`              |   integer     |  not null, primary key        |
