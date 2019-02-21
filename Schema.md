@@ -1,4 +1,4 @@
-USERS
+`Users`
 
 |  column name    |   data type   |    details                    | 
 | -------------   | ------------- | -------------                 |
@@ -13,7 +13,7 @@ USERS
 * index on username, unique: true;
 * index on session-token, unique: true;
 
-Business
+`Business`
 
 |  column name    |   data type   |    details                    | 
 | -------------   | ------------- | -------------                 |
@@ -29,7 +29,8 @@ Business
 * index on user_id
 * has_many  reviews;
 
-Reviews
+`Reviews`
+
 |  column name    |   data type   |    details                    | 
 | -------------   | ------------- | -------------                 |
 | id              |   integer     |  not null, primary key        |
@@ -40,7 +41,7 @@ Reviews
 | created_at      |  datatime     |  not null                     |        
 | updated_at      |  datatime     |  not null                     |
 
-Pictures
+`Pictures`
 
 |  column name    |   data type   |    details                    | 
 | -------------   | ------------- | -------------                 |
