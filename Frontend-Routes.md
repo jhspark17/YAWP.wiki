@@ -11,4 +11,4 @@
 
 # Components
 * `/` 
-  *`Home Page(Index)`
+  * `Home Page(Index)`
