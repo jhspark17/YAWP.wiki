@@ -6,4 +6,7 @@
 * `POST`
   * `api/users`
     * sign up
+* `GET`
+  * `api/users/:id`
+    * retrieve information and reviews of user
  
