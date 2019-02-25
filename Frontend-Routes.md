@@ -1,6 +1,6 @@
 # Heirarchy
 * `Root
- * `App`
+  * `App`
 ***NavBar
 ***Main Components
 *** Footer
