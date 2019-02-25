@@ -2,5 +2,11 @@
 * `Root`
   * `App`
     * `NavBar`
-    * `Main Components`
+    * `Index`
+    * `SignUp`
+    * `Login`
+    * `Business`
+    * `Review`
     * `Footer`
+
+# Components
