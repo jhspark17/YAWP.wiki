@@ -1,7 +1,7 @@
 ## HTML
 * `GET`
   * `/`
-    * `StaticPagesController#root`
+    * StaticPagesController#root
 ## API Endpoints
 ### `users`
 * `POST`
