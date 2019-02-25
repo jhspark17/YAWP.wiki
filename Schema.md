@@ -53,9 +53,9 @@
 | `created_at`      |  datatime     |  not null                          |        
 | `updated_at`      |  datatime     |  not null                          |
 
-belongs_to :user
-belongs_to :business
-has_many :reviews(reviews of reviews)
+* belongs_to :user
+* belongs_to :business
+* has_many :reviews(reviews of reviews)
 
 
 
