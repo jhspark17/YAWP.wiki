@@ -5,57 +5,57 @@ entities: {
   users: {
     1: {
       id: 1,
-      name: 'Darren',
-      username: 'dyong',
-      email: 'dyong@aaonline.io'
+      first_name: 'Sam',
+      last_name:  'Seaborn',
+      email: 'seaborn@email.com'
       },
-    2: {
+   2:  {
       id: 2,
-      name: 'Dean',
-      username: 'bradleysDad'
-      email: 'bradleysDad@aaonline.io'
-      reviews: [1, 2, 3, 4]
-      }
-    3:{
+      first_name: 'Joshua',
+      last_name:  'Lyman',
+      email: 'Lyman@email.com'
+      },
+   3:  {
       id: 3,
-      name: 'Yoni',
-      username: 'pokemonMaster'
-      email: 'pokemonMaster@aaonline.io'
-      }
-    4:{
+      first_name: 'CJ',
+      last_name:  'Cregg',
+      email: 'Cregg@email.com'
+      },
+   4:  {
       id: 4,
-      name: 'Jessie',
-      username: 'gridIsSick'
-      email: 'gridIsSick@aaonline.io'
-      } 
+      first_name: 'Toby',
+      last_name:  'Ziegler',
+      email: 'Ziegler@email.com'
+      }, 
+ },
 
-  },
   Business: {
     1: {
       id: 1,
-      review_id: 11,
-      title: American,
+      business: American
       address: 11 USA Drive,
+      price: $$,
       phone_number: 415-555-5555,
       description: burgers & fries,
       website: 'america.com'
     },
     2: {
       id: 2,
-      review_id: 12,
-      title: Korean,
+      business: Korean
       address: 12 Korean Drive,
-      phone_number: 415-111-1111,
-      description: Kimchi & BBQ,
-      website: 'korea.com'
-    },
-    3: {
-      id: 3,
-      review_id: 13,
-      title: Mexican,
-      address: 13 Mexican Drive,
+      price: $$$$,
       phone_number: 415-222-2222,
-      description: Tacos & Quesadilla,
+      description: Kimchi,
+      website: 'Korea.com'
+    },
+   3: {
+      id: 3,
+      business: Mexican
+      address: 13 Mexican Drive,
+      price: $$$,
+      phone_number: 415-333-3333,
+      description: Tacos & Quesadillas,
+      website: 'Mexico.com'
     },
 
   },
@@ -65,18 +65,21 @@ entities: {
       user_id: 2,
       business_id: 2,
       body: "I love it"
+      rating: 5
     }
     2: {
       id: 2,
       user_id: 3,
       business_id: 1,
-      body: "I hate it"
+      body: "I hate it",
+      rating: 2,
     }
     3: {
       id: 3,
       user_id: 1,
       business_id: 3,
-      body: "Its alright"
+      body: "Its alright",
+      rating: 3
     }
   }
 }
