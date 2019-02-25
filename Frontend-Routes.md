@@ -20,7 +20,7 @@
   * `Business Page`
 * `/business/business_id` 
   * `Business Page`
-* `/business/business_id/reviews
+* `/business/business_id/reviews`
   * `review a business`
-* `/business/business_id/reviews/review_id/edit
+* `/business/business_id/reviews/review_id/edit`
   * `edit a review`
