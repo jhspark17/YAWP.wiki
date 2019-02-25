@@ -10,3 +10,5 @@
     * `Footer`
 
 # Components
+* `/` 
+  *`Home Page(Index)`
