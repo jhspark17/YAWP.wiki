@@ -10,4 +10,11 @@
 * `GET`
   * `api/users/:id`
     * retrieve information and reviews of user
+### `session`
+* `POST`
+  * `api/session`
+    * signin
+* `DELETE`
+  * `api/session`
+    * signout
  
