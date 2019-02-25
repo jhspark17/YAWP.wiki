@@ -3,14 +3,15 @@
 |  column name      |   data type   |    details                    | 
 | -------------     | ------------- | -------------                 |
 | `id`              |   integer     |  not null, primary key        |
-| `Name`            |   string      |  not null, indexed            |
+| `first name`      |   string      |  not null,                    |
+| `last name`       |   string      |  not null,                    |
 | `email`           |   string      |  not null, indexed, unique    |
-| `city`            |   string      |                               |
-| `session_token`   |   string      |  not null, indexed, unique    |
 | `password_digest` |   string      |  not null                     |
+| `zip code`        |   integer     |  not null                     |
+| `session_token`   |   string      |  not null, indexed, unique    |
 | `created_at`      |  datatime     |  not null                     |        
 | `updated_at`      |  datatime     |  not null                     |
-* index on `username, unique: true`
+* index on `email, unique: true`
 * index on `session-token, unique: true`
 `has_many :friends`
 `has_many: :reviews`
@@ -21,9 +22,13 @@
 |  column name      |   data type   |    details                    | 
 | -------------     | ------------- | -------------                 |
 | `id`              |   integer     |  not null, primary key        |
-| `review_id`       |   integer     |  not null,                    |
-| `title`           |   string      |  not null                     |        
-| `address`         |    string     |  not null                     |
+| `business name`   |   string      |  not null, index              |
+| `address`         |   string      |  not null, index, unique      |
+| `address2`        |   string      |  optional                     |
+| `city`            |   string      |  not null                     |        
+| `state`           |   string      |  not null                     |
+| `zipcode`         |   integer     |  not null                     |
+| `rating`          |   integer     |  not null                     |
 | `phone number`    |   integer     |  not null, unique             |
 | `description`     |   string      |  not null, indexed            |
 | `picture_id`      |  integer      |  not null                     |        
@@ -37,15 +42,16 @@
 
 `Reviews`
 
-|  column name      |   data type   |    details                    | 
-| -------------     | ------------- | -------------                 |
-| `id`              |   integer     |  not null, primary key        |
-| `user_id`         |   integer     |  not null, indexed, unique    |
-| `business_id`     |   integer     |  not null,                    |
-| `review_id`       |   integer     |  not null                     |
-| `body`            |   string      |  not null, indexed            |
-| `created_at`      |  datatime     |  not null                     |        
-| `updated_at`      |  datatime     |  not null                     |
+|  column name      |   data type   |    details                         | 
+| -------------     | ------------- | -------------                      |
+| `id`              |   integer     |  not null, primary key             |
+| `body`            |   string      |  not null                          |
+| `rating`          |   integer     |  not null                          |
+| `user_id`         |   integer     |  not null, indexed, foreign key    |
+| `business_id`     |   integer     |  not null,                         |
+| `review_id`       |   integer     |  not null                          |
+| `created_at`      |  datatime     |  not null                          |        
+| `updated_at`      |  datatime     |  not null                          |
 belongs_to :user
 belongs_to :business
 has_many :reviews(reviews of reviews)
