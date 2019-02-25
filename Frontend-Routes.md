@@ -1,5 +1,5 @@
 # Hierarchy
-* `Root
+* `Root`
   * `App`
     * `NavBar`
     * `Main Components`
