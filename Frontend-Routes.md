@@ -1,6 +1,6 @@
 # Hierarchy
 * `Root
   * `App`
-    * `NavBar
+    * `NavBar`
     * `Main Components`
     * `Footer`
