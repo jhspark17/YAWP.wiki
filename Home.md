@@ -1,7 +1,7 @@
 # YAWP Design Documents
 [MVP List](https://github.com/jhspark17/YAWP/wiki/MVP-List)
 <br>
-[Schema](https://github.com/jhspark17/YAWP/wiki/Schema/_edit)
+[Schema](https://github.com/jhspark17/YAWP/wiki/Schema)
 <br>
 [State](https://github.com/jhspark17/YAWP/wiki/State)
 <br>
